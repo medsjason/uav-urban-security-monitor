@@ -1,0 +1,27 @@
+from ultralytics import YOLO
+model = YOLO("/home/group_1/Desktop/Data Analytics Group 1/runs/phase1_freeze-5/weights/best.pt")
+model.train(
+    data="/home/group_1/Desktop/Data Analytics Group 1/yolo_dataset/stratified_v2/data.yaml",
+    epochs=50,
+    imgsz=1280,
+    batch=16,
+    freeze=0,
+    lr0=0.0001,
+    lrf=0.01,
+    warmup_epochs=2,
+    patience=10,
+    optimizer="AdamW",
+    weight_decay=0.001,
+    cos_lr=True,
+    mosaic=1.0,
+    mixup=0.15,
+    scale=0.5,
+    degrees=5.0,
+    flipud=0.1,
+    project="/home/group_1/Desktop/Data Analytics Group 1/runs",
+    name="phase2_finetune",
+    save=True,
+    save_period=5,
+    plots=True,
+    verbose=True,
+)

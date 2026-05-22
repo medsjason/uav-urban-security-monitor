@@ -1,0 +1,52 @@
+{
+  "thresholds": {
+    "restricted_zone_seconds": 3.0,
+    "wrong_way_min_speed": 1.5,
+    "illegal_parking_seconds": 30.0,
+    "stationary_speed": 2.0,
+    "congestion_vehicle_threshold": 10,
+    "congestion_seconds": 8.0,
+    "crowd_people_threshold": 15,
+    "crowd_seconds": 10.0,
+    "loitering_seconds": 120.0,
+    "loitering_max_displacement": 35.0,
+    "pedestrian_vehicle_distance": 55.0,
+    "moving_vehicle_speed": 3.0,
+    "accident_distance": 45.0,
+    "accident_stop_seconds": 4.0,
+    "alert_cooldown_seconds": 30.0
+  },
+  "zones": [
+    {
+      "name": "restricted_zone",
+      "type": "restricted_zone",
+      "points": [[50, 50], [450, 50], [450, 350], [50, 350]]
+    },
+    {
+      "name": "pedestrian_zone",
+      "type": "pedestrian_zone",
+      "points": [[40, 360], [480, 360], [480, 520], [40, 520]]
+    },
+    {
+      "name": "vehicle_lane",
+      "type": "vehicle_lane",
+      "allowed_direction": [1, 0],
+      "points": [[0, 180], [640, 180], [640, 330], [0, 330]]
+    },
+    {
+      "name": "no_parking_zone",
+      "type": "no_parking_zone",
+      "points": [[500, 120], [620, 120], [620, 420], [500, 420]]
+    },
+    {
+      "name": "sidewalk_zone",
+      "type": "sidewalk_zone",
+      "points": [[0, 330], [640, 330], [640, 460], [0, 460]]
+    },
+    {
+      "name": "congestion_zone",
+      "type": "congestion_zone",
+      "points": [[120, 140], [580, 140], [580, 420], [120, 420]]
+    }
+  ]
+}
