@@ -60,7 +60,7 @@ button, input { font: inherit; }
   padding: 12px 14px;
   border: 1px solid var(--border);
   border-radius: 8px;
-  background: #0d1824;
+  background: #0e1b28;
 }
 
 .nav a:hover {
@@ -247,57 +247,6 @@ th { color: var(--muted); font-size: 13px; font-weight: 600; }
   border-left: 4px solid var(--accent-2);
 }
 
-.progress-stack {
-  display: grid;
-  gap: 14px;
-  margin-top: 16px;
-}
-
-.progress-line {
-  display: grid;
-  gap: 7px;
-}
-
-.progress-label {
-  display: flex;
-  justify-content: space-between;
-  gap: 12px;
-  color: var(--muted);
-  font-size: 13px;
-}
-
-.progress-label strong {
-  color: #ffffff;
-}
-
-.progress-track {
-  height: 12px;
-  overflow: hidden;
-  border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  background: #07111a;
-}
-
-.progress-fill {
-  height: 100%;
-  min-width: 0;
-  border-radius: inherit;
-  transition: width 0.25s ease;
-}
-
-.upload-progress-fill {
-  background: linear-gradient(90deg, #35d0ba, #7aa8ff);
-}
-
-.process-progress-fill {
-  background: linear-gradient(90deg, #ffb454, #35d0ba);
-}
-
-.progress-detail {
-  color: var(--muted);
-  font-size: 12px;
-}
-
 .result-panel {
   background:
     linear-gradient(180deg, rgba(53, 208, 186, 0.08), rgba(122, 168, 255, 0.05)),
@@ -435,19 +384,6 @@ th { color: var(--muted); font-size: 13px; font-weight: 600; }
 .route-card strong {
   color: #fff;
   overflow-wrap: anywhere;
-}
-
-.recover-panel {
-  background:
-    linear-gradient(140deg, rgba(122, 168, 255, 0.08), rgba(53, 208, 186, 0.05)),
-    var(--panel);
-}
-
-.recover-row {
-  display: grid;
-  grid-template-columns: minmax(220px, 1fr) auto;
-  gap: 12px;
-  align-items: center;
 }
 
 .dashboard-shell {
@@ -695,80 +631,6 @@ th { color: var(--muted); font-size: 13px; font-weight: 600; }
   text-shadow: 0 1px 4px #000;
 }
 
-.secondary-dashboard-grid {
-  grid-template-areas: none;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
-.alert-card-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 14px;
-}
-
-.alert-card {
-  display: grid;
-  gap: 12px;
-  padding: 16px;
-  border: 1px solid rgba(122, 168, 255, 0.2);
-  border-radius: 8px;
-  background:
-    linear-gradient(140deg, rgba(122, 168, 255, 0.08), rgba(53, 208, 186, 0.04)),
-    #0b1520;
-}
-
-.alert-card-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-}
-
-.alert-card h3,
-.alert-card p,
-.recommendation-box p {
-  margin: 0;
-}
-
-.alert-card h3 {
-  font-size: 16px;
-}
-
-.alert-card p {
-  color: #c8d8e5;
-  line-height: 1.45;
-}
-
-.recommendation-box {
-  display: grid;
-  gap: 6px;
-  padding: 12px;
-  border: 1px solid rgba(255, 180, 84, 0.28);
-  border-radius: 8px;
-  background: rgba(255, 180, 84, 0.08);
-}
-
-.recommendation-box span {
-  color: #ffd69a;
-  font-size: 12px;
-  font-weight: 700;
-  text-transform: uppercase;
-}
-
-.alert-meta-line {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.alert-meta-line span {
-  padding: 5px 8px;
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  color: var(--muted);
-  font-size: 12px;
-}
-
 @media (max-width: 1100px) {
   .dashboard-kpis {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -796,5 +658,4 @@ th { color: var(--muted); font-size: 13px; font-weight: 600; }
   .event-meta { justify-items: start; }
   .bar-row { grid-template-columns: 1fr; gap: 6px; }
   .bar-row strong { justify-self: start; }
-  .recover-row { grid-template-columns: 1fr; }
-}
+} 
