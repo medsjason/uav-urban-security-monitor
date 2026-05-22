@@ -658,4 +658,4 @@ th { color: var(--muted); font-size: 13px; font-weight: 600; }
   .event-meta { justify-items: start; }
   .bar-row { grid-template-columns: 1fr; gap: 6px; }
   .bar-row strong { justify-self: start; }
-} 
+}
